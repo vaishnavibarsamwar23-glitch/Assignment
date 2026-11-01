@@ -1,0 +1,102 @@
+package project2;
+
+public class P8_Assignment_06_10_2026 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		/*
+		 * //1)Inverted Right-Angled Triangle For n = 5:
+		 *****
+		 ****
+		 ***
+		 **
+		 **/
+		int n=5;
+		for(int i=1;i<=n;i++)
+		{
+			for(int j=i;j<=n;j++)
+			{
+				System.out.print("*");
+			}
+			System.out.println();
+		}
+		System.out.println();
+		/*
+		 * 2)Increasing Number Triangle For n = 5: 1 
+		 * 										   12 
+		 * 										   123 
+		 * 										   1234 
+		 * 									       12345
+		 */
+		
+		System.out.println();
+
+		for(int i=1;i<=5;i++)
+		{
+			//int num1=1;
+			for(int j=1;j<=i;j++)
+			{
+				System.out.print(j);
+			}
+			System.out.println();
+		}
+		System.out.println();
+
+		//3)Repeated Number Triangle
+		//1
+		//22
+		//333
+		//4444
+		//55555
+		int num1=1;
+		for(int i=1;i<=5;i++)
+		{
+			for(int j=1;j<=i;j++)
+			{
+				System.out.print(num1);
+			}
+			System.out.println();
+			num1++;
+		}
+		
+		System.out.println();
+
+		//4)Butterfly Pattern
+		//For n = 5:
+		//*        *
+		//**      **
+		//***    ***
+		//****  ****
+		//**********
+		//****  ****
+		//***    ***
+		//**      **
+		//*        *
+		int nnn=5;
+		for(int row=1;row<=5;row++)
+		{
+			for(int star=1;star<=row;star++)
+				System.out.print("*");
+			for(int sp=1;sp<=10-2*row;sp++)
+				System.out.print(" ");
+			for(int star=1;star<=row;star++)
+				System.out.print("*");
+			System.out.println();
+		}
+		for(int row=1;row<=4;row++)
+		{
+			for(int star=1;star<=5-row;star++)
+				System.out.print("*");
+			for(int sp=1;sp<=2*row;sp++)
+				System.out.print(" ");
+			for(int star=1;star<=5-row;star++)
+				System.out.print("*");
+			System.out.println();
+		}
+		
+		
+		
+	}
+
+}

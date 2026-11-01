@@ -1,0 +1,67 @@
+package Project3;
+
+import java.util.Scanner;
+
+public class LastWeek_Oct_2026 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		System.out.println("Q1. Count Vowels and Consonants");
+		Scanner sc=new Scanner(System.in);
+		String ss = sc.next();
+		
+		char cc[]=ss.toLowerCase().toCharArray();
+		int vowels = 0;
+		int consonent=0;
+		
+		for(int j=0;j<cc.length;j++)
+		{
+			if(cc[j]=='a' || cc[j]=='e' || cc[j]=='i' || cc[j]=='o' || cc[j]=='u' )
+				vowels++;
+			else
+				consonent++;
+		}
+		System.out.println("Vowels = "+vowels+" Consonents : "+consonent);
+		
+		
+		System.out.println();
+		System.out.println("Q2. Find the Longest Word");
+		String ss1 = "i lahbh love javvaa programming"; 
+		String word[]=ss1.split(" ");
+		int max = Integer.MIN_VALUE;
+		String mm="";
+		for(String i : word)
+		{
+			if(i.length()>max)
+			{
+				max=i.length();
+				mm=i;
+			}
+		}
+		System.out.println(mm+" : "+max);
+		
+		
+		System.out.println();
+		System.out.println("Q3) Replace a Character in a String");
+		String aa=sc.next();
+		String m=aa.replace('a', 'o');
+		System.out.println(m);
+		
+		
+		System.out.println();
+		System.out.println("Q4)Find All Substrings of a String");
+		String string = "kjlm"; 
+		
+		
+		for(int i=0;i<string.length();i++)
+		{
+			for(int j=i+1;j<string.length()+1;j++) 
+			{
+				System.out.println(string.substring(i,j));
+			}
+		}
+		
+	}
+
+}

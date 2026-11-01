@@ -1,0 +1,27 @@
+package project1;
+
+public class Assignment1 {
+
+	public static void main(String[] args) {
+		
+		
+		/*
+		 * int E_id = 1001; byte age = 28; float salary = 55000.50f; char d_init = 'T';
+		 * boolean permenant = true;
+		 * 
+		 * System.out.println("Employee ID = "+ E_id); System.out.println("Age = "+age);
+		 * System.out.println("Salary = "+salary);
+		 * System.out.println("Department = "+d_init);
+		 * System.out.println("Permanent = "+permenant);
+		 */
+		
+		
+		
+		float p_price = 499.50f;
+		byte quantity = 3;
+		
+		System.out.println("Product Price = "+p_price);
+		System.out.println("Quantity = "+quantity);
+		System.out.println("Total Price = "+(p_price*quantity));
+	}
+}

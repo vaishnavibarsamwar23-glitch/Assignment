@@ -1,0 +1,38 @@
+package Project3;
+
+public class Ass_15_10_2026 {
+
+	// TODO Auto-generated method stub
+			/*Calculate the Area of Different Shapes Write a Java program to demonstrate
+			 * polymorphism Requirements:
+			 * 1. Overload the calculateArea(int radius) method for circle 2. Overload the
+			 * calculateArea(int length,int breadth) method for rectangle Formulas: -
+			 * Circle: Area = 3.14 Ã— radius Ã— radius - Rectangle: Area = length Ã— breadth
+			 * Sample Input: Enter radius of circle: 5 Enter length of rectangle: 8 Enter
+			 * breadth of rectangle: 4
+			 * 
+			 * Expected Output: Area of Circle: 78.5 Area of Rectangle: 32.0
+			 */
+			
+			int radius;
+			int length, breadth;
+	
+	void calculateArea(int radius)
+	{
+		System.out.println("Area of Circle = "+3.14*radius*radius);
+	}
+	void calculateArea(int length, int breadth)
+	{
+		System.out.println("Area of Rectangle = "+(length*breadth));
+
+	}
+	
+	public static void main(String[] args) {
+		
+		Ass_15_10_2026 obj = new Ass_15_10_2026();
+		obj.calculateArea(5);
+		obj.calculateArea(8, 4);
+		
+	}
+
+}
