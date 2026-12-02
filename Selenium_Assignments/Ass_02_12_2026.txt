@@ -1,0 +1,40 @@
+package Selenium;
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.*;
+import java.util.*;
+
+public class Assignment_02_12_2026 {
+	
+	public static void main(String[] args) throws Exception
+	{
+		
+		ChromeDriver driver = new ChromeDriver();
+		Thread.sleep(1000);
+		driver.manage().window().maximize();
+		Thread.sleep(1000);
+		
+		driver.get("https://files.wiseapp.live/upload_files/6932afb3c05630afe5a997f1/upload_d3ff7925-9ebc-4df2-aeb7-4df8fd205090.html");
+		Thread.sleep(4000);
+		
+		WebElement username = driver.findElement(By.id("username"));
+		username.clear();
+		Thread.sleep(1000);
+		username.sendKeys("GSIT");
+		
+		WebElement pass = driver.findElement(By.name("pass"));
+		pass.clear();
+		Thread.sleep(1000);
+		pass.sendKeys("gsit@123");
+		
+		List<WebElement> colors = driver.findElements(By.name("color"));
+		for(int i=0;i<3;i++)
+		{
+			colors.get(i).click();
+			Thread.sleep(500);
+		}
+		driver.quit();
+		
+	}
+
+}
