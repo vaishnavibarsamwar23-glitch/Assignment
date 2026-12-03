@@ -1,0 +1,33 @@
+package Selenium;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.support.ui.Select;
+import org.openqa.selenium.WebElement;
+
+public class Assignment_03_12_2026 {
+
+	public static void main(String[] args) throws Exception
+	{
+		
+		ChromeDriver driver = new ChromeDriver();
+		Thread.sleep(1000);
+		driver.manage().window().maximize();
+		Thread.sleep(1000);
+		driver.get("https://files.wiseapp.live/upload_files/6932afb3c05630afe5a997f1/upload_bf5a5ffc-199b-4418-bd12-3831fe417c43.html");
+		Thread.sleep(4000);
+		
+		WebElement iframe = driver.findElement(By.id("colorFrame"));
+		driver.switchTo().frame(iframe);
+		Thread.sleep(1000);
+		
+		WebElement Color = driver.findElement(By.id("colorDropdown"));
+		Select colordropdown = new Select(Color);
+		colordropdown.selectByVisibleText("Green");
+		Thread.sleep(1000);
+		
+				
+		
+		
+	}
+}
